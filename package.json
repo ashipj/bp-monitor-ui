@@ -1,0 +1,42 @@
+{
+  "name": "bp-monitor-ui",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.ts",
+  "scripts": {
+    "start:entry": "cross-env APP_VARIANT=entry expo start --dev-client --clear",
+    "start:viewer": "cross-env APP_VARIANT=viewer expo start --dev-client --clear",
+    "android:entry": "cross-env APP_VARIANT=entry expo run:android",
+    "android:viewer": "cross-env APP_VARIANT=viewer expo run:android",
+    "build:entry": "cross-env APP_VARIANT=entry node scripts/build-apk.mjs",
+    "build:viewer": "cross-env APP_VARIANT=viewer node scripts/build-apk.mjs",
+    "icons": "node scripts/make-icons.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-native-community/datetimepicker": "9.2.1",
+    "@react-native-firebase/app": "^27.2.0",
+    "@react-native-firebase/messaging": "^27.2.0",
+    "expo": "~58.1.0",
+    "expo-build-properties": "~58.0.12",
+    "expo-constants": "~58.0.16",
+    "expo-status-bar": "~58.0.5",
+    "react": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-gifted-charts": "^1.4.83",
+    "react-native-notify-kit": "^10.10.2",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-svg": "15.16.0"
+  },
+  "devDependencies": {
+    "@types/jest": "30.0.0",
+    "@types/react": "~19.3.0",
+    "cross-env": "^10.1.0",
+    "dotenv": "^18.0.10",
+    "jest": "~30.5.2",
+    "jest-expo": "~58.0.16",
+    "typescript": "~6.0.3"
+  }
+}

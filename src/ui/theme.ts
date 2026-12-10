@@ -1,0 +1,15 @@
+export const colors = {
+  entry: '#0F766E',
+  viewer: '#4338CA',
+  text: '#111827',
+  muted: '#4B5563',
+  border: '#D1D5DB',
+  background: '#F9FAFB',
+  card: '#FFFFFF',
+  error: '#B91C1C',
+  success: '#047857',
+  danger: '#B91C1C',
+  systolic: '#DC2626',
+  diastolic: '#2563EB',
+  pulse: '#059669',
+};
